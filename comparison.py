@@ -7,7 +7,7 @@ e = 75
 #print i made 3d characters
 
 
-#==, >, <, >=, <=, !=
+#==, >, <, >=, <=, !=sds sampmle
 
 #phone_a = 'vertu'
 #phone_b = 'samsung'
