@@ -1,0 +1,2 @@
+# Git tutorial
+# Git is a version control system that allows developers to track changes in their codebase, collaborate with others, and manage different versions of their projects. It is widely used in software development and is an essential tool for modern programming workflows.
